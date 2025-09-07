@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CM Corp - Kommande Webinarium</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .header {
+            text-align: center;
+            color: white;
+            margin-bottom: 40px;
+            padding: 40px 0;
+        }
+
+        .header h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .header .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        .main-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: start;
+        }
+
+        .webinar-info {
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        .webinar-info h2 {
+            color: #667eea;
+            font-size: 2rem;
+            margin-bottom: 20px;
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 10px;
+        }
+
+        .event-details {
+            margin: 30px 0;
+        }
+
+        .detail-item {
+            display: flex;
+            align-items: center;
+            margin: 15px 0;
+            padding: 10px;
+            background: #f8f9fa;
+            border-radius: 8px;
+        }
+
+        .detail-item strong {
+            min-width: 100px;
+            color: #667eea;
+        }
+
+        .registration-form {
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        .registration-form h2 {
+            color: #667eea;
+            margin-bottom: 20px;
+            text-align: center;
+            font-size: 1.8rem;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+            color: #555;
+        }
+
+        .form-group input,
+        .form-group select {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #e1e5e9;
+            border-radius: 8px;
+            font-size: 16px;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+
+        .submit-btn {
+            width: 100%;
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            color: white;
+            padding: 15px;
+            border: none;
+            border-radius: 8px;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .submit-btn:hover {
+            transform: translateY(-2px);
+        }
+
+        .success-message {
+            display: none;
+            background: #d4edda;
+            color: #155724;
+            padding: 15px;
+            border-radius: 8px;
+            margin-top: 20px;
+            text-align: center;
+        }
+
+        @media (max-width: 768px) {
+            .main-content {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+            
+            .header h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>Kommande Webinarium</h1>
+            <p class="subtitle">Utbildning och kunskap för framtiden med CM Corp</p>
+        </header>
+
+        <main class="main-content">
+            <section class="webinar-info">
+                <h2>Digital Transformation 2025</h2>
+                <p style="font-size: 1.1rem; margin-bottom: 20px; color: #666;">
+                    Lär dig hur du kan digitalisera ditt företag och förbli konkurrenskraftig i den moderna affärsvärlden.
+                </p>
+
+                <div class="event-details">
+                    <div class="detail-item">
+                        <strong>Datum:</strong>
+                        <span>15 Oktober 2025</span>
+                    </div>
+                    <div class="detail-item">
+                        <strong>Tid:</strong>
+                        <span>14:00 - 16:00 (CEST)</span>
+                    </div>
+                    <div class="detail-item">
+                        <strong>Format:</strong>
+                        <span>Online via Microsoft Teams</span>
+                    </div>
+                    <div class="detail-item">
+                        <strong>Kostnad:</strong>
+                        <span style="color: #667eea; font-weight: bold;">Helt gratis!</span>
+                    </div>
+                </div>
+
+                <div style="background: #f8f9fa; padding: 20px; border-radius: 10px; margin-top: 20px;">
+                    <h3 style="color: #667eea; margin-bottom: 10px;">Våra experter:</h3>
+                    <ul style="list-style: none; padding-left: 0;">
+                        <li style="margin: 8px 0; padding: 8px; background: white; border-radius: 5px;">
+                            <strong>Anna Karlsson</strong> - Digital Strategist, CM Corp
+                        </li>
+                        <li style="margin: 8px 0; padding: 8px; background: white; border-radius: 5px;">
+                            <strong>Erik Lindberg</strong> - Cloud Solutions Architect
+                        </li>
+                        <li style="margin: 8px 0; padding: 8px; background: white; border-radius: 5px;">
+                            <strong>Maria Johansson</strong> - Change Management Expert
+                        </li>
+                    </ul>
+                </div>
+
+                <div style="background: #fff3cd; padding: 20px; border-radius: 10px; margin-top: 20px;">
+                    <h3 style="color: #856404; margin-bottom: 10px;">Vad du kommer att lära dig:</h3>
+                    <ul style="color: #856404;">
+                        <li>Identifiera digitala möjligheter i din bransch</li>
+                        <li>Planera en framgångsrik digital transformation</li>
+                        <li>Implementera moderna teknologier effektivt</li>
+                        <li>Mäta och optimera digitala processer</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section class="registration-form">
+                <h2>Registrera dig nu</h2>
+                <form id="webinarForm">
+                    <div class="form-group">
+                        <label for="name">Fullständigt namn *</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">E-postadress *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="company">Företag/Organisation</label>
+                        <input type="text" id="company" name="company">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="position">Befattning</label>
+                        <input type="text" id="position" name="position">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="experience">Erfarenhet av digital transformation</label>
+                        <select id="experience" name="experience">
+                            <option value="">Välj en nivå</option>
+                            <option value="nybörjare">Nybörjare</option>
+                            <option value="grundläggande">Grundläggande kunskap</option>
+                            <option value="erfaren">Erfaren</option>
+                            <option value="expert">Expert</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Telefonnummer</label>
+                        <input type="tel" id="phone" name="phone">
+                    </div>
+
+                    <button type="submit" class="submit-btn">
+                        Registrera dig för webinariet
+                    </button>
+
+                    <div class="success-message" id="successMessage">
+                        Tack för din registrering! Du kommer att få en bekräftelse via e-post inom kort.
+                    </div>
+                </form>
+
+                <p style="font-size: 0.9rem; color: #666; margin-top: 15px; text-align: center;">
+                    * Obligatoriska fält. Vi respekterar din integritet och delar aldrig dina uppgifter.
+                </p>
+            </section>
+        </main>
+
+        <footer style="text-align: center; color: white; margin-top: 60px; padding: 20px; opacity: 0.8;">
+            <p>&copy; 2025 CM Corp. Alla rättigheter förbehållna.</p>
+            <p>Kontakta oss: info@cmcorp.se | +46 8 123 456 78</p>
+        </footer>
+    </div>
+
+    <script>
+        document.getElementById('webinarForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Samla formulärdata
+            const formData = new FormData(this);
+            const data = Object.fromEntries(formData);
+            
+            // Simulera framgång
+            console.log('Registreringsdata:', data);
+            
+            // Visa framgångsmeddelande
+            document.getElementById('successMessage').style.display = 'block';
+            
+            // Rensa formuläret
+            this.reset();
+        });
+    </script>
+</body>
+</htmll
